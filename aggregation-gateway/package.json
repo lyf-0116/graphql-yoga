@@ -1,0 +1,19 @@
+{
+  "name": "aggregation-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "零依赖的接口聚合网关：请求级关联去重/批处理、字段级容错、别名严格映射、订阅断线清理",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "test": "bun test test/",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "22",
+    "typescript": "5.9.3"
+  }
+}
